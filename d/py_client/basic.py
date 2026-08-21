@@ -1,6 +1,9 @@
 import requests
-endpoint="https://httpbin.org/anything"
-response=requests.get(endpoint,data={"a":"b"})
-print(response.json())
-print(response.text)
+
+endpoint="http://127.0.0.1:8000/api/"
+response=requests.post(endpoint, json={"c":"k"})
+
+
+
 print(response.status_code)
+print(response.json())
